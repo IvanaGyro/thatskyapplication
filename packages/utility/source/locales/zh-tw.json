@@ -2259,7 +2259,17 @@
 			"total-spent-file-title": "總花費",
 			"total-spent-file-description": "你的總花費內容過長，無法直接在Discord中顯示，因此已為你產生檔案。",
 			"total-spent-file-standard-currency": "一般貨幣",
-			"total-spent-file-seasonal-currency": "季節貨幣"
+			"total-spent-file-seasonal-currency": "季節貨幣",
+			"share-image-title": "",
+			"share-image-heading": "",
+			"share-image-date": "",
+			"share-image-alt": "",
+			"share-image-error": "",
+			"share-image-copy": "",
+			"share-image-copied": "",
+			"share-image-copy-error": "",
+			"share-image-share-error": "",
+			"share-image-download": ""
 		},
 		"checklist": {
 			"title": "清單",

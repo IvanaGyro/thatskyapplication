@@ -2269,7 +2269,17 @@
 			"total-spent-file-title": "Custo total",
 			"total-spent-file-description": "O custo total foi grande demais para ser exibido no Discord, então foi preciso gerar um arquivo.",
 			"total-spent-file-standard-currency": "Moeda padrão",
-			"total-spent-file-seasonal-currency": "Moeda sazonal"
+			"total-spent-file-seasonal-currency": "Moeda sazonal",
+			"share-image-title": "",
+			"share-image-heading": "",
+			"share-image-date": "",
+			"share-image-alt": "",
+			"share-image-error": "",
+			"share-image-copy": "",
+			"share-image-copied": "",
+			"share-image-copy-error": "",
+			"share-image-share-error": "",
+			"share-image-download": ""
 		},
 		"checklist": {
 			"title": "Checklist",

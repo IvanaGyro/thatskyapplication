@@ -2269,7 +2269,17 @@
 			"total-spent-file-title": "Coût total",
 			"total-spent-file-description": "",
 			"total-spent-file-standard-currency": "Monnaie standard",
-			"total-spent-file-seasonal-currency": "Monnaie saisonnière"
+			"total-spent-file-seasonal-currency": "Monnaie saisonnière",
+			"share-image-title": "",
+			"share-image-heading": "",
+			"share-image-date": "",
+			"share-image-alt": "",
+			"share-image-error": "",
+			"share-image-copy": "",
+			"share-image-copied": "",
+			"share-image-copy-error": "",
+			"share-image-share-error": "",
+			"share-image-download": ""
 		},
 		"checklist": {
 			"title": "Liste à cocher",
